@@ -84,6 +84,7 @@ Well-known and industry-standard resources are included as a baseline reference.
 - [Google OR-Tools](https://developers.google.com/optimization) - Open source software suite for optimization, tuned for tackling the world's toughest problems in vehicle routing, flows, integer and linear programming, and constraint programming
 - [Batch Census Geocoder ](https://geocoding.geo.census.gov/geocoder/locations/addressbatch?form) - Free geocoding for addresses that are within the United States, Puerto Rico, and the U.S. Island Areas
 - [Valhalla](https://github.com/valhalla/valhalla) - Open Source Routing Engine for OpenStreetMap.Includes tools like time+distance matrix computation, isochrones, elevation sampling, map matching and tour optimization (Travelling Salesman) 
+- [Air Waybill Tracker](https://airwaybilltracker.com/) - Free air waybill (AWB) tracking for 164 cargo airlines. Enter an 11-digit AWB number and it identifies the airline from the 3-digit prefix and opens that airline's own cargo tracking page. No sign-up
 - Need more contributions
 
 ---
