@@ -151,6 +151,14 @@ Well-known and industry-standard resources are included as a baseline reference.
 - [ERPNext](https://www.erpnext.com/) - Open source ERP with stock, warehouse and purchasing modules
 - [Open Logistics Foundation](https://openlogisticsfoundation.org/) - European foundation publishing open source logistics software and standards
 
+### Community-Submitted Tools
+
+Free tools suggested by contributors, often by their makers. Reviewed before adding: each one was working, free and needed no sign-up when added.
+
+- [Air Waybill Tracker](https://airwaybilltracker.com/) - Free air waybill (AWB) tracking for 150+ cargo airlines. Enter an 11-digit AWB number and it identifies the airline from the 3-digit prefix and opens that airline's own cargo tracking page. No sign-up
+- [Seller Tool Shed CBM Calculator](https://sellertoolshed.com/cbm-calculator/) - Calculates a consignment's cubic metres and cubic feet from carton dimensions and quantity, with air/LCL chargeable weight and a container-volume comparison
+- [QR Code Shed Barcode Labels](https://qrcodeshed.com/barcode-labels/) - Prepare printable QR, Data Matrix or linear barcode labels (EAN, UPC, Code 128) in a browser for A4, Letter or thermal roll stock
+
 ---
 
 ## Contributing
