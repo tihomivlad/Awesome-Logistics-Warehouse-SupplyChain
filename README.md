@@ -16,6 +16,7 @@ Well-known and industry-standard resources are included as a baseline reference.
 - [Conferences & Events](#conferences--events)
 - [Communities & Forums](#communities--forums)
 - [Under The Radar or Open Source Tools](#undertheradar-or-opensource-tools)
+- [Supply Chain AI Skills](#supply-chain-ai-skills)
 
 ## Industry News & Publications
 
@@ -160,6 +161,12 @@ Free tools suggested by contributors, often by their makers. Reviewed before add
 - [QR Code Shed Barcode Labels](https://qrcodeshed.com/barcode-labels/) - Prepare printable QR, Data Matrix or linear barcode labels (EAN, UPC, Code 128) in a browser for A4, Letter or thermal roll stock
 - [Pick-wave consolidation](https://kit.chcbz.net/tools/pick-wave-totals/) - Free in-browser CSV tool that totals a pick wave's order lines by bin and SKU and flags repeated lines for review. Inputs stay in the browser
 - [Strong Tower Freight Calculators](https://strongtoweronline.com/calculators) - Free, no sign-up trucking and brokerage tools: LTL density and freight class, fuel surcharge, lane margin, detention, IFTA, X12 EDI validation and carrier fraud checks. Built by a freight TMS consulting firm
+
+## Supply Chain AI Skills
+
+- [awesome-supply-chain skills](https://github.com/kishorkukreja/awesome-supply-chain/tree/main/skills) - 130+ agent skills for supply chain problems (bin packing, VRP, capacity planning, cargo, clinical-trial logistics and more), installable as a Claude/Codex plugin. MIT licensed.
+- [FreightUtils MCP](https://github.com/SoapyRED/freightutils-mcp) - MCP server that gives AI assistants freight tools: loading metres, CBM, chargeable weight, pallet fit, ADR dangerous goods lookups, HS codes, Incoterms and container/AWB validation. Free tier works without sign-up. MIT licensed.
+- [mcp-optimizer](https://github.com/dmitryanchikov/mcp-optimizer) - MCP server that lets an AI assistant solve optimization problems with OR-Tools and PuLP: TSP/VRP with time windows, knapsack, assignment, transportation, scheduling and production planning. MIT licensed.
 
 ---
 
