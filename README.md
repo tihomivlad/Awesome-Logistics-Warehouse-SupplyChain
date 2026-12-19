@@ -159,7 +159,7 @@ Free tools suggested by contributors, often by their makers. Reviewed before add
 - [Seller Tool Shed CBM Calculator](https://sellertoolshed.com/cbm-calculator/) - Calculates a consignment's cubic metres and cubic feet from carton dimensions and quantity, with air/LCL chargeable weight and a container-volume comparison
 - [QR Code Shed Barcode Labels](https://qrcodeshed.com/barcode-labels/) - Prepare printable QR, Data Matrix or linear barcode labels (EAN, UPC, Code 128) in a browser for A4, Letter or thermal roll stock
 - [Pick-wave consolidation](https://kit.chcbz.net/tools/pick-wave-totals/) - Free in-browser CSV tool that totals a pick wave's order lines by bin and SKU and flags repeated lines for review. Inputs stay in the browser
-- [Strong Tower Freight Calculators & AI Governance Scorecard](https://strongtoweronline.com/calculators) - Free, no-signup suite of North American freight operations calculators (detention, fuel surcharge, LTL NMFC density, lane margin, IFTA, and 12-factor Freight AI Governance Scorecard) plus a zero-auth Freight REST API/MCP ([api](https://strongtoweronline.com/api)) published by [Strong Tower Consulting](https://strongtoweronline.com/)
+- [Strong Tower Freight Calculators](https://strongtoweronline.com/calculators) - Free, no sign-up trucking and brokerage tools: LTL density and freight class, fuel surcharge, lane margin, detention, IFTA, X12 EDI validation and carrier fraud checks. Built by a freight TMS consulting firm
 
 ---
 
