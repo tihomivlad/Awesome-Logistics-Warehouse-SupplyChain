@@ -16,7 +16,7 @@ Well-known and industry-standard resources are included as a baseline reference.
 - [Conferences & Events](#conferences--events)
 - [Communities & Forums](#communities--forums)
 - [Under The Radar or Open Source Tools](#undertheradar-or-opensource-tools)
-- [Supply Chain AI Skills](#supply-chain-ai-skills)
+- [Supply Chain AI Skills & MCP Servers](#supply-chain-ai-skills--mcp-servers)
 
 ## Industry News & Publications
 
@@ -162,7 +162,12 @@ Free tools suggested by contributors, often by their makers. Reviewed before add
 - [Pick-wave consolidation](https://kit.chcbz.net/tools/pick-wave-totals/) - Free in-browser CSV tool that totals a pick wave's order lines by bin and SKU and flags repeated lines for review. Inputs stay in the browser
 - [Strong Tower Freight Calculators](https://strongtoweronline.com/calculators) - Free, no sign-up trucking and brokerage tools: LTL density and freight class, fuel surcharge, lane margin, detention, IFTA, X12 EDI validation and carrier fraud checks. Built by a freight TMS consulting firm
 
-## Supply Chain AI Skills
+## Supply Chain AI Skills & MCP Servers
+
+Add-ons that give an AI assistant supply chain know-how or working tools.
+
+- **Skills** are folders of instructions (a `SKILL.md` file plus any scripts) that teach an AI agent how to handle a task. To use one, copy its folder into your assistant's skills or custom-instructions folder, or install it with the plugin command the repo gives. Agent tools that support skills include Claude Code, Codex, Cursor and GitHub Copilot.
+- **MCP servers** use the open [Model Context Protocol](https://modelcontextprotocol.io/) to give an AI assistant tools it can call, such as a freight calculator or an optimization solver. To use one, add the server to your assistant's MCP settings: either a URL for a hosted server, or a command such as `npx ...` or `uvx ...` that runs it on your computer. Most AI apps and code editors now support MCP. Each repo's README gives the exact snippet.
 
 - [awesome-supply-chain skills](https://github.com/kishorkukreja/awesome-supply-chain/tree/main/skills) - 130+ agent skills for supply chain problems (bin packing, VRP, capacity planning, cargo, clinical-trial logistics and more), installable as a Claude/Codex plugin. MIT licensed.
 - [FreightUtils MCP](https://github.com/SoapyRED/freightutils-mcp) - MCP server that gives AI assistants freight tools: loading metres, CBM, chargeable weight, pallet fit, ADR dangerous goods lookups, HS codes, Incoterms and container/AWB validation. Free tier works without sign-up. MIT licensed.
