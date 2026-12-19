@@ -160,6 +160,7 @@ Free tools suggested by contributors, often by their makers. Reviewed before add
 - [QR Code Shed Barcode Labels](https://qrcodeshed.com/barcode-labels/) - Prepare printable QR, Data Matrix or linear barcode labels (EAN, UPC, Code 128) in a browser for A4, Letter or thermal roll stock
 - [Pick-wave consolidation](https://kit.chcbz.net/tools/pick-wave-totals/) - Free in-browser CSV tool that totals a pick wave's order lines by bin and SKU and flags repeated lines for review. Inputs stay in the browser
 - [Strong Tower Freight Calculators](https://strongtoweronline.com/calculators) - Free, no sign-up trucking and brokerage tools: LTL density and freight class, fuel surcharge, lane margin, detention, IFTA, X12 EDI validation and carrier fraud checks. Built by a freight TMS consulting firm
+- [DOT Verdict](https://dotverdict.com/) - Free, no sign-up USDOT and MC motor carrier vetting tool combining FMCSA authority, insurance filings (BMC-91X, BMC-35), inspection history, and safety status on one page, plus a free 5-carrier bulk checker ([bulk](https://dotverdict.com/bulk)) and keyless read-only REST/MCP endpoints
 
 ---
 
