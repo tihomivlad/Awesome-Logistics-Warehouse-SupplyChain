@@ -189,6 +189,10 @@ Formal guidelines may be added if there is sufficient interest. For now, please 
 - Freely accessible, high-signal resources
 - Tools or content with real practitioner value
 - Links that are not paywalled, ad-heavy, or primarily marketing-driven
+- The tool's website should have been live for at least 30 days. Newer tools are welcome
+  but may be held until they reach that age.
+- Listed tools are rechecked from time to time. Links that break, add a paywall, or change
+  purpose are removed.
 
 The intent is to reduce information asymmetry and surface genuinely useful resources.
 
