@@ -162,6 +162,7 @@ Free tools suggested by contributors, often by their makers. Reviewed before add
 - [Pick-wave consolidation](https://kit.chcbz.net/tools/pick-wave-totals/) - Free in-browser CSV tool that totals a pick wave's order lines by bin and SKU and flags repeated lines for review. Inputs stay in the browser
 - [Strong Tower Freight Calculators](https://strongtoweronline.com/calculators) - Free, no sign-up trucking and brokerage tools: LTL density and freight class, fuel surcharge, lane margin, detention, IFTA, X12 EDI validation and carrier fraud checks. Built by a freight TMS consulting firm
 - [Order Check](https://github.com/Lz020316/order-check) - Compares order and shipment CSVs by order number and SKU, totals split shipments and exports discrepancies. Runs offline in a browser after download
+- [Brisk Atlas](https://briskatlas.com/) - Free, no sign-up supplier scorecard with weighted criteria, pass/fail must-have gates, weight breakpoint sensitivity analysis and Excel/CSV templates
 
 ## Supply Chain AI Skills & MCP Servers
 
