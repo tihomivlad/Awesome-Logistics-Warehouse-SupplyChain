@@ -162,7 +162,8 @@ Free tools suggested by contributors, often by their makers. Reviewed before add
 - [Pick-wave consolidation](https://kit.chcbz.net/tools/pick-wave-totals/) - Free in-browser CSV tool that totals a pick wave's order lines by bin and SKU and flags repeated lines for review. Inputs stay in the browser
 - [Strong Tower Freight Calculators](https://strongtoweronline.com/calculators) - Free, no sign-up trucking and brokerage tools: LTL density and freight class, fuel surcharge, lane margin, detention, IFTA, X12 EDI validation and carrier fraud checks. Built by a freight TMS consulting firm
 - [Brisk Atlas](https://briskatlas.com/) - Free, no sign-up supplier scorecard with weighted criteria, pass/fail must-have gates, weight breakpoint sensitivity analysis and Excel/CSV templates
-- [Fortitude21 Dangerous Goods Tools](https://fortitude21.com/dangerous-goods-api) - Free, no sign-up API and MCP server for dangerous goods packaging: UN number to permitted containers, UN mark decoder, ADR 1,000-point check, IBC inspection dates and bund sizing. Made by Fortitude21, a container maker
+- [Fortitude21 Dangerous Goods Tools](https://fortitude21.com/calculator) - Free, no sign-up calculators for dangerous goods packaging: permitted containers by UN number (157 liquids), UN mark decoder, ADR 1,000-point check, IBC inspection dates and bund sizing. Also available as an [API and MCP server](https://fortitude21.com/dangerous-goods-api). Made by a container manufacturer
+- [Livnaro](https://livnaro.cc/) - Free, no sign-up CBM calculator for mixed carton sizes, with chargeable weight for sea LCL, air, express and road, plus container fit for dry, reefer, open-top and flat-rack boxes
 
 ## Supply Chain AI Skills & MCP Servers
 
