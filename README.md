@@ -83,6 +83,7 @@ Well-known and industry-standard resources are included as a baseline reference.
 - [IATA](https://www.iata.org/) - Air cargo regulations
 - [FMCSA Hours of Service](https://www.fmcsa.dot.gov/regulations/hours-of-service) - Driver hours rules that drive transit time and dispatch planning
 - [FMCSA SAFER Company Snapshot](https://safer.fmcsa.dot.gov/CompanySnapshot.aspx) - Free lookup of a carrier's operating authority, insurance and safety record by USDOT/MC number. A quick first step in carrier vetting and fraud checks
+- [Which FMCSA file holds which fact](https://www.9owls.com/guides/fmcsa-motus-carrier-lookup/) - Free guide to seven public FMCSA data files (authority history, insurance filings, suspensions, company record, out-of-service orders, crashes), with the columns to read and what each file does not show. A guide, not a lookup tool
 - [PHMSA Hazardous Materials Safety](https://www.phmsa.dot.gov/about-phmsa/offices/office-hazardous-materials-safety) - U.S. hazmat transportation rules and guidance
 - [Harmonized Tariff Schedule (USITC)](https://hts.usitc.gov/) - Searchable U.S. tariff classification and duty rates
 - [UFLPA (CBP)](https://www.cbp.gov/trade/forced-labor/UFLPA) - Uyghur Forced Labor Prevention Act guidance and entity list for import compliance
