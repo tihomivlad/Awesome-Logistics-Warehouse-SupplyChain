@@ -164,6 +164,7 @@ Free tools suggested by contributors, often by their makers. Reviewed before add
 - [Brisk Atlas](https://briskatlas.com/) - Free, no sign-up supplier scorecard with weighted criteria, pass/fail must-have gates, weight breakpoint sensitivity analysis and Excel/CSV templates
 - [Fortitude21 Dangerous Goods Tools](https://fortitude21.com/calculator) - Free, no sign-up calculators for dangerous goods packaging: permitted containers by UN number (157 liquids), UN mark decoder, ADR 1,000-point check, IBC inspection dates and bund sizing. Also available as an [API and MCP server](https://fortitude21.com/dangerous-goods-api). Made by a container manufacturer
 - [Livnaro](https://livnaro.cc/) - Free, no sign-up CBM calculator for mixed carton sizes, with chargeable weight for sea LCL, air, express and road, plus container fit for dry, reefer, open-top and flat-rack boxes
+- [Packing List to Excel](https://packinglisttoexcel.com/) - Free, no sign-up browser tool for cleaning supplier Excel/CSV packing lists (unmerging carton ranges, skipping subtotal rows, preserving leading zeros, normalizing US/EU decimals), validating ISO 6346 container check digits, and running daily CI/PL/BOL preview checks. Optional paid credit packs apply only to PDF/scan OCR and multi-sheet customs/FBA workbook exports
 
 ## Supply Chain AI Skills & MCP Servers
 
